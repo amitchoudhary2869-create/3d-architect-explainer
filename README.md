@@ -68,7 +68,3 @@ Transform complex architectural information into visually engaging, educational 
 
 To be decided.
 ```
- 
-5. **Commit changes** पर क्लिक करें।
-
-इसके बाद हम अपने Skill की **final testing और error checking** करेंगे। अभी इसे complete घोषित नहीं करेंगे जब तक सभी files और folder paths verify नहीं हो जाते।
