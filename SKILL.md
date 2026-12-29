@@ -158,3 +158,46 @@ For every project, prepare:
 - Visual Style: Cinematic realistic 3D
 
 For YouTube Shorts, use 9:16 and 1080x1920.
+
+## Workflow Integration
+
+Before producing the final documentary, follow all three workflow files.
+
+### Step 9: Image-to-Video Workflow
+
+Read:
+`workflows/image-to-video-workflow.md`
+
+Generate and verify reference images before animation.
+
+### Step 10: Video Generation
+
+Read:
+`workflows/video-generation-prompts.md`
+
+Create individual video prompts with camera and motion instructions.
+
+### Step 11: Audio and Sound Design
+
+Read:
+`workflows/audio-and-sound-design.md`
+
+Prepare narration, background music, sound effects and subtitles.
+
+### Step 12: Final Editing and Export
+
+Read:
+`workflows/final-editing-and-export.md`
+
+Prepare the final editing timeline and export settings.
+
+### Final Project Validation
+
+Before completing a project:
+
+- Verify all research sources.
+- Check architectural accuracy.
+- Verify scene consistency.
+- Check image and video quality.
+- Synchronize narration and subtitles.
+- Verify final video export.
